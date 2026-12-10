@@ -1,0 +1,7 @@
+dash
+dash-bootstrap-components
+dash-ag-grid
+plotly
+pandas
+numpy
+gunicorn

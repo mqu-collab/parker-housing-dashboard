@@ -1,0 +1,25 @@
+input,value,unit
+Starting year,2027,year
+Starting liquid savings,42000,USD
+Starting retirement balance,58000,USD
+Monthly take home income,7800,USD
+Monthly retirement contribution,900,USD outside take home income
+Monthly nonhousing expenses excluding debt,3100,USD
+Monthly rent,1800,USD
+Monthly student loan payment,450,USD
+Student loan balance,20000,USD
+Student loan note rate,0.055,annual nominal
+Annual income growth,0.03,decimal
+Annual expense and rent growth,0.025,decimal
+Savings yield,0.03,annual effective
+Retirement return,0.06,annual effective
+Home price January 2027,320000,USD
+Annual home price growth,0.025,decimal
+Down payment rate,0.2,decimal
+Closing costs rate,0.03,decimal of price
+Mortgage note rate,0.065,annual nominal
+Mortgage years,30,years
+Annual property tax rate,0.018,decimal of purchase price
+Monthly insurance,125,USD at purchase
+Annual maintenance rate,0.01,decimal of purchase price
+Required liquid reserve after purchase,18000,USD
